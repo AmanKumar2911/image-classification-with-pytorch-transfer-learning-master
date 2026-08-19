@@ -96,7 +96,4 @@ erno
 progress
 ```
 ## Authors
-- Alexander Manasson
-
-## Acknowledgements
-- Udacity for providing template notebook code
+- Aman Kumar
